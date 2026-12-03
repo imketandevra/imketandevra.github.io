@@ -1,3 +1,5 @@
-# https://www.robotstxt.org/robotstxt.html
+# https://www.ketandevra.com
 User-agent: *
-Disallow:
+Allow: /
+
+Sitemap: https://www.ketandevra.com/sitemap.xml

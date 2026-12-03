@@ -1,16 +1,6 @@
-import { Typography } from '@mui/material';
+import Portfolio from './Portfolio';
 
-const Dashbaord = () => {
-  return (
-    <div style={{}}>
-      <Typography style={{ fontFamily: 'cursive', fontSize: 60, fontWeight: 600 }}>
-        Ketan Devra pali
-      </Typography>
-      <Typography style={{ fontFamily: 'monospace', fontSize: 20, fontWeight: 400 }}>
-        Full Stack Developer
-      </Typography>
-    </div>
-  );
-};
+/** Legacy export kept for compatibility; home now uses Portfolio. */
+const Dashbaord = () => <Portfolio />;
 
 export default Dashbaord;

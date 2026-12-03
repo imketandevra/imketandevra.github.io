@@ -1,15 +1,7 @@
-import logo from './logo.svg';
-import './App.css';
-import Dashbaord from './screens/Dashboard';
+import Portfolio from './screens/Portfolio';
 
 function App() {
-  return (
-    <div className="App">
-      <header className="App-header">
-        <Dashbaord />
-      </header>
-    </div>
-  );
+  return <Portfolio />;
 }
 
 export default App;

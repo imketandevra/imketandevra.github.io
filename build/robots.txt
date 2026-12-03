@@ -1,0 +1,5 @@
+# https://www.ketandevra.com
+User-agent: *
+Allow: /
+
+Sitemap: https://www.ketandevra.com/sitemap.xml
