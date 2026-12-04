@@ -464,6 +464,50 @@ button {
   max-width: 42rem;
 }
 
+.project-roles {
+  display: grid;
+  gap: 0.95rem;
+  margin: 0 0 1rem;
+  max-width: 44rem;
+}
+
+.project-role h4 {
+  font-family: var(--sans);
+  font-size: 0.9rem;
+  font-weight: 650;
+  letter-spacing: -0.01em;
+  margin-bottom: 0.35rem;
+  color: var(--ink);
+}
+
+.project-role ul {
+  list-style: disc;
+  padding-left: 1.15rem;
+  display: grid;
+  gap: 0.28rem;
+}
+
+.project-role li {
+  color: var(--muted);
+  font-size: 0.94rem;
+  line-height: 1.45;
+}
+
+.project-highlights {
+  list-style: disc;
+  padding-left: 1.15rem;
+  display: grid;
+  gap: 0.28rem;
+  margin: 0 0 1rem;
+  max-width: 44rem;
+}
+
+.project-highlights li {
+  color: var(--muted);
+  font-size: 0.94rem;
+  line-height: 1.45;
+}
+
 .tag-list {
   list-style: none;
   display: flex;
